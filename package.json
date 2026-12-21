@@ -28,23 +28,23 @@
     "test:integration": "node --disable-warning=ExperimentalWarning --test \"test/integration/*.it.ts\""
   },
   "dependencies": {
-    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/node": "^2.1.3",
     "@modelcontextprotocol/server": "^2.3.1",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "parquet-wasm": "0.9.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@excalidraw/utils": "0.1.8",
-    "@modelcontextprotocol/client": "^2.4.0",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@excalidraw/utils": "0.1.10",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
     "husky": "9.1.7",
     "mermaid": "11.17.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitepress": "1.6.4",
     "vitepress-plugin-mermaid": "2.0.17"
   }
